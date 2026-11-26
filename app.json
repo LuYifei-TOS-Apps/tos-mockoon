@@ -1,0 +1,33 @@
+{
+  "id": "mockoon",
+  "recipe": "mockoon-v1",
+  "version": "9.10.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-mockoon#readme",
+  "official": "https://mockoon.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Mockoon",
+      "auth": "Mockoon contributors",
+      "descript": "Run a local HTTP mock API using an OpenAPI file or a Mockoon environment.",
+      "important": "Mock API binds to NAS loopback port 19187. Keep a backup of the API definition.",
+      "release_note": "First TOS release of Mockoon CLI with a local sample OpenAPI definition."
+    },
+    "zh-cn": {
+      "name": "Mockoon",
+      "auth": "Mockoon 贡献者",
+      "descript": "从 OpenAPI 文件或 Mockoon 环境运行本地模拟 HTTP API。",
+      "important": "模拟 API 绑定 NAS 本机回环端口 19187。请备份 API 定义。",
+      "release_note": "首次发布 TOS 版 Mockoon CLI，附带 OpenAPI 示例。"
+    },
+    "zh-hk": {
+      "name": "Mockoon",
+      "auth": "Mockoon 貢獻者",
+      "descript": "使用 OpenAPI 檔案或 Mockoon 環境執行本機模擬 HTTP API。",
+      "important": "模擬 API 綁定 NAS 本機回環連接埠 19187。請備份 API 定義。",
+      "release_note": "首次發佈 TOS 版 Mockoon CLI，附有 OpenAPI 範例。"
+    }
+  }
+}
